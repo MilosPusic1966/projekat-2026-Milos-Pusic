@@ -13,7 +13,6 @@ namespace projekat_2026_Milos_Pusic
         static public SqlConnection Connect()
         {
             string CS;
-
             CS = ConfigurationManager.ConnectionStrings["skola"].ConnectionString;
             SqlConnection conn = new SqlConnection(CS);
             return conn; 
