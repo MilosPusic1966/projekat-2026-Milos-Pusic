@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33122.133
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "projekat-2026-Milos-Pusic", "projekat-2026-Milos-Pusic.csproj", "{7ED898BA-B85E-4E83-8CEE-3387327C61FF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7ED898BA-B85E-4E83-8CEE-3387327C61FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7ED898BA-B85E-4E83-8CEE-3387327C61FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7ED898BA-B85E-4E83-8CEE-3387327C61FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7ED898BA-B85E-4E83-8CEE-3387327C61FF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BF5DCD53-0980-4A28-8090-3D82ADE791D9}
+	EndGlobalSection
+EndGlobal
